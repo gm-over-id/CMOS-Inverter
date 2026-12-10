@@ -1,4 +1,4 @@
-# ⚡ Static-CMOS-Inverter-90nm
+# ⚡ Static-CMOS-Inverter-90nm ⚡
 
 > **Schematic-level design, DC Voltage Transfer Characteristics (VTC), transient switching dynamics, and power characterization of a Static CMOS Inverter implemented in 90 nm CMOS technology (`gpdk090`) using Cadence Virtuoso and Spectre.**
 
